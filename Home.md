@@ -18,6 +18,8 @@ A good start into the project is understanding the map files ([/maps](https://gi
 
 The file ObjectIndex ([/objects/objectIndex.json](https://github.com/eskolinaar/rpg-math/blob/main/objects/objectIndex.json)) defines an id and metadata for every object in the game. Every new model (=glb-file) must be added before use in the game. At startup time the game loops over this index and loads every object into browser memory.
 
+![technical overview fielddata](https://raw.githubusercontent.com/eskolinaar/rpg-math/main/documentation/technical_overview_fielddata.png)
+
 ### maps
 
 Maps are stored in [/maps](https://github.com/eskolinaar/rpg-math/tree/main/maps). They are JSON-based and therefore human readable.
