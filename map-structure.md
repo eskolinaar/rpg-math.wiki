@@ -41,7 +41,7 @@ an array that contains height*width values. each value represents a floor/wall t
 the first value is the most top/left element in the map editor and the most north/west element in the 3d-world of the game.
 the values of the array are the id ob the object in the objectindex (/objects/objectIndex.json) 
 
-![technical overview fielddata](https://raw.githubusercontent.com/eskolinaar/rpg-math/main/documentation/technical_overview_fielddata.png)
+![technical overview mapdata](https://github.com/eskolinaar/rpg-math/raw/main/documentation/technical_overview_mapdata.png)
 
 **mobs**
 
