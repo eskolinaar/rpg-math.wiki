@@ -16,7 +16,7 @@ On windows i can recommend a package like https://www.wampserver.com/en/. But an
 
 A good start into the project is understanding the map files ([/maps](https://github.com/eskolinaar/rpg-math/tree/main/maps)) together with the ObjectIndex [/objects/objectIndex.json](https://github.com/eskolinaar/rpg-math/blob/main/objects/objectIndex.json).
 
-The file ObjectIndex ([/objects/objectIndex.json](https://github.com/eskolinaar/rpg-math/blob/main/objects/objectIndex.json)) defines an id and metadata for every object in the game. Every new model (=glb-file) must be added before use in the game. At startup time the game loops over this index and loads every object into browser memory.
+The file ObjectIndex ([/objects/objectIndex.json](https://github.com/eskolinaar/rpg-math/blob/main/objects/objectIndex.json)) defines an id and metadata for every object in the game. Every new model (=glb-file) must be added before use in the game. When loading a map the game loops over this index and loads every used object into browser memory.
 
 ![technical overview mapdata](https://github.com/eskolinaar/rpg-math/raw/main/documentation/technical_overview_mapdata.png)
 
